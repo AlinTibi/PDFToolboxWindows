@@ -10,12 +10,13 @@
       },
       "PDFsharp-WPF": {
         "type": "Direct",
-        "requested": "[6.2.4, )",
-        "resolved": "6.2.4",
-        "contentHash": "wD2byoUNGc/IDmSSSPLGGCNMXf4TybnjKlcYa40nuWIYLVA4DSvnCvWr7HbsBEwFvAYRP6DceQ4MN35COD/pdw==",
+        "requested": "[6.5.1, )",
+        "resolved": "6.5.1",
+        "contentHash": "wIvzJFkhGHk9RK12KXYVaCMJZTIenmjRgIzv9C4V7tqpQgI9iiZl6jIH02yaWRrkJLyGn/5Im4L9nCnLAwbpWA==",
         "dependencies": {
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
-          "System.Security.Cryptography.Pkcs": "8.0.1"
+          "System.Security.Cryptography.Pkcs": "8.0.2",
+          "empira.License": "7.0.0"
         }
       },
       "System.Security.Cryptography.Pkcs": {
@@ -27,6 +28,11 @@
           "Microsoft.Bcl.Cryptography": "10.0.15",
           "System.Formats.Asn1": "10.0.15"
         }
+      },
+      "empira.License": {
+        "type": "Transitive",
+        "resolved": "7.0.0",
+        "contentHash": "2jIKI2POPgf0LU7whschdoB2XCicGIbMBIxRdKCCMWC+4cMSRvuJBHSJhEA++G2gaz2jf3YbNkn9f0/lHM1d7Q=="
       },
       "Microsoft.Bcl.Cryptography": {
         "type": "Transitive",
